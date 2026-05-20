@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória do Tux 🐧</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐧 Jogo da Memória do Tux</h1>
+        <div class="info-bar">
+            <span id="moves">Jogadas: 0</span>
+            <span id="timer">Tempo: 0s</span>
+            <button id="restart-btn">🔄 Reiniciar</button>
+        </div>
+        <div class="board" id="board"></div>
+        <div class="win-message" id="win-message">
+            <h2>🎉 Parabéns! Você venceu!</h2>
+            <p id="win-stats"></p>
+            <button id="play-again-btn">Jogar Novamente</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
